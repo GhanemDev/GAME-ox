@@ -1,0 +1,31 @@
+.game{
+    width: 255px;
+    text-align: center;
+    font-family: sans-serif;
+    color: aliceblue;
+    margin: auto;
+    font-weight: 500;
+
+}
+.title{
+    background-color: rgb(240, 15, 82);
+    padding: 5px 0;
+    margin: 5px 0;
+
+}
+span{
+    color: #fa0;
+}
+.square{
+    width: 80px;
+    height: 80px;
+     background-color: rgb(240, 15, 82);
+     float: left;
+     margin: 2px;
+     font-size:50px;
+    
+}
+.square:hover{
+    background-color: black;
+    cursor: pointer;
+}
